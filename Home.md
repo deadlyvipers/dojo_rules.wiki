@@ -4,4 +4,4 @@ All members should read the _[rules](Rules)_
 
 [DeadlyVipers](https://github.com/deadlyvipers)
 
-[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
+[LINK]([![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel))
